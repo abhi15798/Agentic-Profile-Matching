@@ -30,10 +30,3 @@
    ```bash
    streamlit run app.py
    ```
-
-## 5–6 Minute Demo Video Recording Guide
-- **0:00 – 0:50 | Architecture & State Machine:** Show `state_machine_diagram.png` and `AgentState` (`messages`, `job_requirements`, `shortlist`, `previous_rankings`).
-- **0:50 – 2:00 | Multi-Round Screening:** Run initial JD screening in Streamlit (`parse_jd` -> `extract_requirements` -> Round 1 Top 10/100 -> Rounds 2 & 3 Hire/Borderline/No-Hire + Borderline improvement suggestions).
-- **2:00 – 3:30 | Interactive Tool Calling:** Run *"Compare the top 3 matches side by side"*, *"Why did Arjun Patel rank higher than Jane Smith?"*, and *"Generate screening interview questions for John Doe"*.
-- **3:30 – 5:00 | Iterative Refinement:** Update requirements mid-chat (*"Make Kubernetes a strict must-have and require 5+ years experience"*) and show the automatic re-ranking + **Ranking Changes & Rationale** delta explanation.
-- **5:00 – 5:30 | Wrap-Up:** Show `test_scenarios.py` output in terminal.
